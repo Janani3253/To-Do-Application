@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>To Do List</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </head>
+    <link rel="stylesheet" href="../dashboard/style.css">
+    <body>
+        <div class="container d-flex justify-content-center align-items-center vh-100">
+            <div class="card p-4 shadow" style="width: 450px;height: 400px;">
+                <i><h3 class="text-center text-primary">To-Do List Application</h3></i>
+                <i><h4 class="text-center text-primary">Login</h4></i><br>
+                <div class="row mb-3">
+                    <div class="input-group mb-3">
+                        <label for="username"><span class="input-group-text">Username</span></label>
+                        <input type="text" class="form-control" placeholder="First Name" id="username" style="border-radius:5px ;">
+                        <input type="text" class="form-control" placeholder="Last Name" id="lastname" style="border-radius:5px ;">
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="input-group mb-3">
+                        <label for="Email"><span class="input-group-text">Email ID</span></label>
+                        <input type="email" class="form-control" placeholder="Enter Email" id="email" style="border-radius:5px ;">
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="input-group mb-3">
+                        <label for="Password"><span class="input-group-text">Password</span></label>
+                        <input type="password" class="form-control" placeholder="Enter password" id="password" style="border-radius:5px ;">
+                    </div>
+                </div>
+            <div class="text-center">
+                <button onclick="login()" class="btn btn-primary" style="width:100px;"> Login</button>
+            </div>
+            <p id="loginresult" style="position: fixed; top: 20px; right: 20px; width: 300px; z-index: 9999;"></p>
+            </div>
+        </div>
+        </div>
+    </body>
+    <script src="../dashboard/app.js"></script>
+</html>
